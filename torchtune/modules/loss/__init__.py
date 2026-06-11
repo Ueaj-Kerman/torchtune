@@ -7,6 +7,7 @@
 from .ce_chunked_output_loss import CEWithChunkedOutputLoss
 
 from .cross_entropy_loss import LinearCrossEntropyLoss
+from .jepa_kv_loss import JEPAKVPredictionLoss
 from .kd_losses import (
     ForwardKLLoss,
     ForwardKLWithChunkedOutputLoss,
@@ -20,6 +21,7 @@ from .loss_types import RLLoss, SFTLoss
 __all__ = [
     "CEWithChunkedOutputLoss",
     "ForwardKLLoss",
+    "JEPAKVPredictionLoss",
     "ForwardKLWithChunkedOutputLoss",
     "ReverseKLLoss",
     "ReverseKLWithChunkedOutputLoss",
